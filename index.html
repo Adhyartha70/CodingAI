@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroStore - Peralatan Listrik Profesional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#0891b2',
+                        secondary: '#84cc16',
+                        accent: '#f59e0b',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-primary">⚡ ElectroStore</h1>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-gray-900 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Beranda</a>
+                        <a href="#products" class="text-gray-600 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Produk</a>
+                        <a href="#categories" class="text-gray-600 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Kategori</a>
+                        <a href="#about" class="text-gray-600 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Tentang</a>
+                        <a href="#contact" class="text-gray-600 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Kontak</a>
+                    </div>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <button class="bg-primary text-white px-6 py-2 rounded-lg font-medium hover:bg-primary/90 transition-colors">
+                        Minta Penawaran
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-gray-600 hover:text-primary" onclick="toggleMobileMenu()">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+                <a href="#home" class="text-gray-900 block px-3 py-2 text-base font-medium">Beranda</a>
+                <a href="#products" class="text-gray-600 block px-3 py-2 text-base font-medium">Produk</a>
+                <a href="#categories" class="text-gray-600 block px-3 py-2 text-base font-medium">Kategori</a>
+                <a href="#about" class="text-gray-600 block px-3 py-2 text-base font-medium">Tentang</a>
+                <a href="#contact" class="text-gray-600 block px-3 py-2 text-base font-medium">Kontak</a>
+                <button class="w-full text-left bg-primary text-white px-3 py-2 rounded-lg font-medium mt-4">
+                    Minta Penawaran
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-r from-gray-50 to-gray-100 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 text-balance">
+                        Solusi Peralatan Listrik 
+                        <span class="text-primary">Terpercaya</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 text-pretty">
+                        Menyediakan peralatan listrik berkualitas tinggi untuk kontraktor profesional dan penggemar DIY. Keamanan dan kualitas adalah prioritas utama kami.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-primary text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-primary/90 transition-colors">
+                            Belanja Sekarang
+                        </button>
+                        <button class="border-2 border-primary text-primary px-8 py-4 rounded-lg font-semibold text-lg hover:bg-primary hover:text-white transition-colors">
+                            Lihat Katalog
+                        </button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="/placeholder.svg?height=500&width=600" 
+                         alt="Peralatan Listrik Profesional" 
+                         class="rounded-lg shadow-2xl">
+                    <div class="absolute -bottom-6 -left-6 bg-secondary text-white p-4 rounded-lg shadow-lg">
+                        <div class="text-2xl font-bold">15+</div>
+                        <div class="text-sm">Tahun Pengalaman</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Tips Section -->
+    <section class="bg-secondary/10 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Tips Keamanan Listrik</h2>
+                <p class="text-lg text-gray-600">Keselamatan adalah prioritas utama dalam setiap pekerjaan listrik</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-secondary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🔒</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Matikan Listrik</h3>
+                    <p class="text-gray-600">Selalu matikan sumber listrik sebelum melakukan pekerjaan instalasi atau perbaikan.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-secondary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🧤</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Gunakan APD</h3>
+                    <p class="text-gray-600">Pakai alat pelindung diri seperti sarung tangan isolasi dan sepatu safety.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-secondary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">⚡</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Periksa Tegangan</h3>
+                    <p class="text-gray-600">Gunakan multimeter untuk memastikan tidak ada tegangan sebelum bekerja.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Produk Unggulan</h2>
+                <p class="text-xl text-gray-600">Peralatan listrik berkualitas tinggi dengan sertifikasi internasional</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="/placeholder.svg?height=250&width=300" 
+                         alt="Bor Listrik Profesional" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold mb-2">Bor Listrik Profesional</h3>
+                        <p class="text-gray-600 text-sm mb-4">Bor listrik dengan daya tinggi untuk pekerjaan berat</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">Rp 1.250.000</span>
+                            <button class="bg-primary text-white px-4 py-2 rounded-lg text-sm hover:bg-primary/90 transition-colors">
+                                Beli
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://www.jakartanotebook.com/p/fnirsi-oscilloscope-digital-3in1-multimeter-signal-generator-2ch-10mhz-2c23t-black-or-blue" 
+                         alt="Multimeter Digital" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold mb-2">Multimeter Digital</h3>
+                        <p class="text-gray-600 text-sm mb-4">Alat ukur listrik digital dengan akurasi tinggi</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">Rp 450.000</span>
+                            <button class="bg-primary text-white px-4 py-2 rounded-lg text-sm hover:bg-primary/90 transition-colors">
+                                Beli
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="/placeholder.svg?height=250&width=300" 
+                         alt="Kabel Listrik" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold mb-2">Kabel Listrik NYA</h3>
+                        <p class="text-gray-600 text-sm mb-4">Kabel tembaga berkualitas tinggi 2.5mm²</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">Rp 85.000</span>
+                            <button class="bg-primary text-white px-4 py-2 rounded-lg text-sm hover:bg-primary/90 transition-colors">
+                                Beli
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="/placeholder.svg?height=250&width=300" 
+                         alt="Helm Safety" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold mb-2">Helm Safety</h3>
+                        <p class="text-gray-600 text-sm mb-4">Helm pelindung dengan standar keamanan internasional</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">Rp 125.000</span>
+                            <button class="bg-primary text-white px-4 py-2 rounded-lg text-sm hover:bg-primary/90 transition-colors">
+                                Beli
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="bg-gray-50 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Kategori Produk</h2>
+                <p class="text-xl text-gray-600">Temukan peralatan listrik sesuai kebutuhan Anda</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center">
+                    <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">🔧</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Alat Tangan</h3>
+                    <p class="text-gray-600 mb-6">Tang, obeng, kunci pas, dan alat tangan lainnya</p>
+                    <button class="text-primary font-semibold hover:underline">Lihat Produk →</button>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center">
+                    <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">⚡</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Alat Ukur</h3>
+                    <p class="text-gray-600 mb-6">Multimeter, tang ampere, tester, dan alat ukur listrik</p>
+                    <button class="text-primary font-semibold hover:underline">Lihat Produk →</button>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center">
+                    <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">🔌</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Komponen</h3>
+                    <p class="text-gray-600 mb-6">MCB, kontaktor, relay, dan komponen listrik lainnya</p>
+                    <button class="text-primary font-semibold hover:underline">Lihat Produk →</button>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center">
+                    <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">🦺</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Keselamatan</h3>
+                    <p class="text-gray-600 mb-6">Helm, sarung tangan, sepatu safety, dan APD lainnya</p>
+                    <button class="text-primary font-semibold hover:underline">Lihat Produk →</button>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center">
+                    <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">💡</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Penerangan</h3>
+                    <p class="text-gray-600 mb-6">Lampu LED, fitting, ballast, dan peralatan penerangan</p>
+                    <button class="text-primary font-semibold hover:underline">Lihat Produk →</button>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center">
+                    <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">🔋</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Power Supply</h3>
+                    <p class="text-gray-600 mb-6">Trafo, UPS, stabilizer, dan peralatan catu daya</p>
+                    <button class="text-primary font-semibold hover:underline">Lihat Produk →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">Mengapa Memilih ElectroStore?</h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Dengan pengalaman lebih dari 15 tahun di industri peralatan listrik, kami berkomitmen menyediakan produk berkualitas tinggi dengan harga terjangkau.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <div class="w-8 h-8 bg-secondary rounded-full flex items-center justify-center">
+                                    <span class="text-white text-sm">✓</span>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg font-semibold mb-2">Produk Bersertifikat</h3>
+                                <p class="text-gray-600">Semua produk memiliki sertifikat SNI dan standar internasional</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <div class="w-8 h-8 bg-secondary rounded-full flex items-center justify-center">
+                                    <span class="text-white text-sm">✓</span>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg font-semibold mb-2">Garansi Resmi</h3>
+                                <p class="text-gray-600">Garansi resmi dari distributor dan after-sales service terpercaya</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <div class="w-8 h-8 bg-secondary rounded-full flex items-center justify-center">
+                                    <span class="text-white text-sm">✓</span>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg font-semibold mb-2">Pengiriman Cepat</h3>
+                                <p class="text-gray-600">Pengiriman ke seluruh Indonesia dengan jaminan aman dan cepat</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <img src="/placeholder.svg?height=500&width=600" 
+                         alt="Gudang ElectroStore" 
+                         class="rounded-lg shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-gray-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Hubungi Kami</h2>
+                <p class="text-xl text-gray-300">Siap membantu kebutuhan peralatan listrik Anda</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">📞</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Telepon</h3>
+                    <p class="text-gray-300">+62 21 1234 5678</p>
+                    <p class="text-gray-300">+62 812 3456 7890</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">✉️</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Email</h3>
+                    <p class="text-gray-300">info@electrostore.co.id</p>
+                    <p class="text-gray-300">sales@electrostore.co.id</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">📍</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Alamat</h3>
+                    <p class="text-gray-300">Jl. Industri Raya No. 123</p>
+                    <p class="text-gray-300">Jakarta Timur, 13560</p>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center">
+                <button class="bg-primary text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-primary/90 transition-colors">
+                    Minta Penawaran Sekarang
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-4">⚡ ElectroStore</h3>
+                    <p class="text-gray-300 mb-4">
+                        Solusi terpercaya untuk semua kebutuhan peralatan listrik Anda.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-primary transition-colors">Facebook</a>
+                        <a href="#" class="text-gray-300 hover:text-primary transition-colors">Instagram</a>
+                        <a href="#" class="text-gray-300 hover:text-primary transition-colors">WhatsApp</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Produk</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Alat Tangan</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Alat Ukur</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Komponen</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Keselamatan</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Layanan</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Konsultasi</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Instalasi</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Maintenance</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Training</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Informasi</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Tentang Kami</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Kebijakan Privasi</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Syarat & Ketentuan</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-300">
+                    © 2024 ElectroStore. Semua hak dilindungi undang-undang.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
